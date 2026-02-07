@@ -1,0 +1,38 @@
+# --------------------
+# Python / Backend
+# --------------------
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.sqlite3
+*.db
+*.log
+*.env
+*.DS_Store
+
+# --------------------
+# Node / Frontend
+# --------------------
+node_modules/
+dist/
+build/
+*.log
+*.DS_Store
+.env
+.vite/
+
+# --------------------
+# IDE / Editor
+# --------------------
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# --------------------
+# Misc
+# --------------------
+*.bak
+*.swp

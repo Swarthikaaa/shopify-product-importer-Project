@@ -1,0 +1,4 @@
+ID,Handle,Title,Body (HTML),Vendor,Product Type,Tags,Variant ID,Variant SKU,Variant Price,Variant Compare At Price,Variant Inventory Qty,Variant Weight,Option1 Name,Option1 Value
+,shirt-basic,Basic Tee,Classic t-shirt,Acme,Shirts,"basic,tee",,TS-BASIC-S,19.99,,50,,Size,S
+,shirt-basic,Basic Tee,,,,,TS-BASIC-M,19.99,,60,,Size,M
+,shirt-basic,Basic Tee,,,,,TS-BASIC-L,19.99,,40,,Size,L
